@@ -1,16 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" role="img" aria-label="Footer wave">
   <defs>
-    <linearGradient id="footerBg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0B63CE" stop-opacity="0.85" />
-      <stop offset="50%" stop-color="#00C6FF" stop-opacity="0.85" />
-      <stop offset="100%" stop-color="#0B63CE" stop-opacity="0.85" />
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="50%" stop-color="#F0F7FF" />
+      <stop offset="100%" stop-color="#FFFFFF" />
     </linearGradient>
-    <linearGradient id="footerDeep" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0A0E17" />
-      <stop offset="100%" stop-color="#0D1B2A" />
+    <linearGradient id="waveBlue1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#93C5FD" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#93C5FD" stop-opacity="0.45" />
+    </linearGradient>
+    <linearGradient id="waveBlue2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1D4ED8" />
+      <stop offset="50%" stop-color="#0B5FFF" />
+      <stop offset="100%" stop-color="#0284C7" />
     </linearGradient>
     <clipPath id="footerClip">
-      <rect x="0" y="0" width="1200" height="120" rx="14" ry="14" />
+      <rect x="0" y="0" width="1200" height="120" rx="16" ry="16" />
     </clipPath>
     <style>
       .wave1 { animation: drift 9s ease-in-out infinite alternate; }
@@ -18,7 +24,8 @@
       .foot-text {
         font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
         font-size: 13px;
-        fill: #C9D1D9;
+        font-weight: 600;
+        fill: #FFFFFF;
         letter-spacing: 0.6px;
       }
       @keyframes drift {
@@ -36,12 +43,12 @@
   </defs>
 
   <g clip-path="url(#footerClip)">
-    <rect width="1200" height="120" fill="url(#footerDeep)" />
-    <path class="wave1" d="M 0 42 Q 200 18 400 42 T 800 42 T 1200 42 L 1280 42 L 1280 120 L -40 120 Z" fill="url(#footerBg)" fill-opacity="0.28" />
-    <path class="wave2" d="M -40 62 Q 180 38 380 62 T 780 62 T 1240 62 L 1240 120 L -40 120 Z" fill="url(#footerBg)" fill-opacity="0.45" />
+    <rect width="1200" height="120" fill="url(#bgGrad)" />
+    <path class="wave1" d="M 0 38 Q 200 14 400 38 T 800 38 T 1200 38 L 1280 38 L 1280 120 L -40 120 Z" fill="url(#waveBlue1)" />
+    <path class="wave2" d="M -40 58 Q 180 34 380 58 T 780 58 T 1240 58 L 1240 120 L -40 120 Z" fill="url(#waveBlue2)" />
     <text class="foot-text" x="600" y="96" text-anchor="middle">
-      Crafted with precision by Dushyant Saini  •  Keep Building &amp; Keep Learning
+      Crafted with precision by Dushyant Saini  •  Blue &amp; White Edition
     </text>
-    <rect x="0.5" y="0.5" width="1199" height="119" rx="14" ry="14" fill="none" stroke="#30363D" stroke-opacity="0.7" />
+    <rect x="0.75" y="0.75" width="1198.5" height="118.5" rx="16" ry="16" fill="none" stroke="#BFDBFE" stroke-width="1.5" />
   </g>
 </svg>

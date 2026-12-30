@@ -130,28 +130,28 @@
 ## Featured Projects
 
 <p align="center">
-  <sub>A curated showcase of builds — drop your repository list to replace placeholders with real project details.</sub>
+  <sub>A curated showcase of my featured builds and upcoming engineering projects.</sub>
 </p>
 
-<!-- NOTE: Replace these placeholders with your exact GitHub repository names, descriptions & links -->
+<!-- Featured Projects Showcase (Doctor Doom Black & Emerald Theme) -->
 <div align="center">
   <table>
     <tr>
       <td width="50%" valign="top">
-        <h3>01 · Project Name One</h3>
-        <p>Brief 1–2 line summary explaining what the project solves, its core features, and its impact.</p>
+        <h3>01 · Kavach</h3>
+        <p>A safety &amp; protection-focused web application built to deliver fast, reliable assistance and a clean, trustworthy user experience.</p>
         <p>
-          <img src="https://img.shields.io/badge/Stack-HTML%20%7C%20CSS%20%7C%20JS-000000?style=flat-square&labelColor=15803D&color=000000" alt="Tech Stack" />
+          <img src="https://img.shields.io/badge/Focus-Safety%20%26%20Security-000000?style=flat-square&labelColor=15803D&color=000000" alt="Kavach focus" />
         </p>
         <p>
           <a href="https://github.com/crazy-develop?tab=repositories"><strong>View Repository →</strong></a>
         </p>
       </td>
       <td width="50%" valign="top">
-        <h3>02 · Project Name Two</h3>
-        <p>Brief 1–2 line summary highlighting the logic, architecture, or API integration behind it.</p>
+        <h3>02 · Shuvidha</h3>
+        <p>A utility &amp; convenience platform designed to simplify everyday workflows with an intuitive, responsive interface and smooth navigation.</p>
         <p>
-          <img src="https://img.shields.io/badge/Stack-Java%20%7C%20DSA-000000?style=flat-square&labelColor=1F2937&color=000000" alt="Tech Stack" />
+          <img src="https://img.shields.io/badge/Focus-Utility%20%26%20Web%20App-000000?style=flat-square&labelColor=1F2937&color=000000" alt="Shuvidha focus" />
         </p>
         <p>
           <a href="https://github.com/crazy-develop?tab=repositories"><strong>View Repository →</strong></a>
@@ -160,23 +160,23 @@
     </tr>
     <tr>
       <td width="50%" valign="top">
-        <h3>03 · Project Name Three</h3>
-        <p>Brief 1–2 line summary covering the UI/UX design, hosting platform, and live features.</p>
+        <h3>03 · DSA Vault (Java)</h3>
+        <p><em>Planned / In Progress</em> — Structured Java solutions, patterns, time/space notes, and revision sheets for core DSA topics.</p>
         <p>
-          <img src="https://img.shields.io/badge/Stack-Firebase%20%7C%20Vercel-000000?style=flat-square&labelColor=1F2937&color=000000" alt="Tech Stack" />
+          <img src="https://img.shields.io/badge/Stack-Java%20%7C%20DSA-000000?style=flat-square&labelColor=1F2937&color=000000" alt="DSA Vault stack" />
         </p>
         <p>
-          <a href="https://github.com/crazy-develop?tab=repositories"><strong>View Repository →</strong></a>
+          <a href="https://github.com/crazy-develop?tab=repositories"><strong>Explore Repos →</strong></a>
         </p>
       </td>
       <td width="50%" valign="top">
-        <h3>04 · Project Name Four</h3>
-        <p>Brief 1–2 line summary about your workflow automation, utility tool, or hackathon build.</p>
+        <h3>04 · Automation Hub</h3>
+        <p><em>Planned / In Progress</em> — Smart developer workflows connecting APIs, alerts, and CI/CD pipelines using GitHub Actions &amp; n8n.</p>
         <p>
-          <img src="https://img.shields.io/badge/Stack-GitHub_Actions%20%7C%20n8n-000000?style=flat-square&labelColor=15803D&color=000000" alt="Tech Stack" />
+          <img src="https://img.shields.io/badge/Stack-GitHub_Actions%20%7C%20n8n-000000?style=flat-square&labelColor=15803D&color=000000" alt="Automation Hub stack" />
         </p>
         <p>
-          <a href="https://github.com/crazy-develop?tab=repositories"><strong>View Repository →</strong></a>
+          <a href="https://github.com/crazy-develop?tab=repositories"><strong>Explore Repos →</strong></a>
         </p>
       </td>
     </tr>

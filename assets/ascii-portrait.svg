@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 512" width="500" height="512" role="img" aria-label="Animated Black and White ASCII Portrait of Dushyant Saini">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 533" width="510" height="533" role="img" aria-label="Full Animated Black and White ASCII Portrait of Dushyant Saini">
   <defs>
     <linearGradient id="hdrGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#0A0F0D" />
@@ -16,7 +16,7 @@
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.95" />
     </linearGradient>
     <clipPath id="bodyClip">
-      <rect x="1" y="40" width="498" height="471" />
+      <rect x="1" y="40" width="508" height="492" />
     </clipPath>
     <style>
       .title {
@@ -34,7 +34,7 @@
       }
       .ascii {
         font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
-        font-size: 9.9px;
+        font-size: 9.2px;
         font-weight: 600;
         fill: #F3F4F6;
         letter-spacing: 0px;
@@ -46,15 +46,15 @@
         letter-spacing: 0.4px;
       }
       .beam {
-        animation: sweep 3.4s linear 1 forwards;
+        animation: sweep 3.6s linear 1 forwards;
       }
       .ambient-scan {
-        animation: loopScan 6s ease-in-out 3.8s infinite;
+        animation: loopScan 6s ease-in-out 4.0s infinite;
       }
       .blink {
         animation: pulse 1.6s ease-in-out infinite;
       }
-      .r0{animation:decode 0.32s ease-out 0.0s both;}.r1{animation:decode 0.32s ease-out 0.08s both;}.r2{animation:decode 0.32s ease-out 0.15s both;}.r3{animation:decode 0.32s ease-out 0.23s both;}.r4{animation:decode 0.32s ease-out 0.31s both;}.r5{animation:decode 0.32s ease-out 0.38s both;}.r6{animation:decode 0.32s ease-out 0.46s both;}.r7{animation:decode 0.32s ease-out 0.54s both;}.r8{animation:decode 0.32s ease-out 0.62s both;}.r9{animation:decode 0.32s ease-out 0.69s both;}.r10{animation:decode 0.32s ease-out 0.77s both;}.r11{animation:decode 0.32s ease-out 0.85s both;}.r12{animation:decode 0.32s ease-out 0.92s both;}.r13{animation:decode 0.32s ease-out 1.0s both;}.r14{animation:decode 0.32s ease-out 1.08s both;}.r15{animation:decode 0.32s ease-out 1.15s both;}.r16{animation:decode 0.32s ease-out 1.23s both;}.r17{animation:decode 0.32s ease-out 1.31s both;}.r18{animation:decode 0.32s ease-out 1.38s both;}.r19{animation:decode 0.32s ease-out 1.46s both;}.r20{animation:decode 0.32s ease-out 1.54s both;}.r21{animation:decode 0.32s ease-out 1.62s both;}.r22{animation:decode 0.32s ease-out 1.69s both;}.r23{animation:decode 0.32s ease-out 1.77s both;}.r24{animation:decode 0.32s ease-out 1.85s both;}.r25{animation:decode 0.32s ease-out 1.92s both;}.r26{animation:decode 0.32s ease-out 2.0s both;}.r27{animation:decode 0.32s ease-out 2.08s both;}.r28{animation:decode 0.32s ease-out 2.15s both;}.r29{animation:decode 0.32s ease-out 2.23s both;}.r30{animation:decode 0.32s ease-out 2.31s both;}.r31{animation:decode 0.32s ease-out 2.38s both;}.r32{animation:decode 0.32s ease-out 2.46s both;}.r33{animation:decode 0.32s ease-out 2.54s both;}.r34{animation:decode 0.32s ease-out 2.62s both;}.r35{animation:decode 0.32s ease-out 2.69s both;}.r36{animation:decode 0.32s ease-out 2.77s both;}.r37{animation:decode 0.32s ease-out 2.85s both;}.r38{animation:decode 0.32s ease-out 2.92s both;}.r39{animation:decode 0.32s ease-out 3.0s both;}
+      .r0{animation:decode 0.32s ease-out 0.0s both;}.r1{animation:decode 0.32s ease-out 0.07s both;}.r2{animation:decode 0.32s ease-out 0.14s both;}.r3{animation:decode 0.32s ease-out 0.2s both;}.r4{animation:decode 0.32s ease-out 0.27s both;}.r5{animation:decode 0.32s ease-out 0.34s both;}.r6{animation:decode 0.32s ease-out 0.41s both;}.r7{animation:decode 0.32s ease-out 0.48s both;}.r8{animation:decode 0.32s ease-out 0.54s both;}.r9{animation:decode 0.32s ease-out 0.61s both;}.r10{animation:decode 0.32s ease-out 0.68s both;}.r11{animation:decode 0.32s ease-out 0.75s both;}.r12{animation:decode 0.32s ease-out 0.82s both;}.r13{animation:decode 0.32s ease-out 0.89s both;}.r14{animation:decode 0.32s ease-out 0.95s both;}.r15{animation:decode 0.32s ease-out 1.02s both;}.r16{animation:decode 0.32s ease-out 1.09s both;}.r17{animation:decode 0.32s ease-out 1.16s both;}.r18{animation:decode 0.32s ease-out 1.23s both;}.r19{animation:decode 0.32s ease-out 1.29s both;}.r20{animation:decode 0.32s ease-out 1.36s both;}.r21{animation:decode 0.32s ease-out 1.43s both;}.r22{animation:decode 0.32s ease-out 1.5s both;}.r23{animation:decode 0.32s ease-out 1.57s both;}.r24{animation:decode 0.32s ease-out 1.63s both;}.r25{animation:decode 0.32s ease-out 1.7s both;}.r26{animation:decode 0.32s ease-out 1.77s both;}.r27{animation:decode 0.32s ease-out 1.84s both;}.r28{animation:decode 0.32s ease-out 1.91s both;}.r29{animation:decode 0.32s ease-out 1.97s both;}.r30{animation:decode 0.32s ease-out 2.04s both;}.r31{animation:decode 0.32s ease-out 2.11s both;}.r32{animation:decode 0.32s ease-out 2.18s both;}.r33{animation:decode 0.32s ease-out 2.25s both;}.r34{animation:decode 0.32s ease-out 2.31s both;}.r35{animation:decode 0.32s ease-out 2.38s both;}.r36{animation:decode 0.32s ease-out 2.45s both;}.r37{animation:decode 0.32s ease-out 2.52s both;}.r38{animation:decode 0.32s ease-out 2.59s both;}.r39{animation:decode 0.32s ease-out 2.66s both;}.r40{animation:decode 0.32s ease-out 2.72s both;}.r41{animation:decode 0.32s ease-out 2.79s both;}.r42{animation:decode 0.32s ease-out 2.86s both;}.r43{animation:decode 0.32s ease-out 2.93s both;}.r44{animation:decode 0.32s ease-out 3.0s both;}.r45{animation:decode 0.32s ease-out 3.06s both;}.r46{animation:decode 0.32s ease-out 3.13s both;}.r47{animation:decode 0.32s ease-out 3.2s both;}
       @keyframes decode {
         0% { opacity: 0; transform: translateX(-3px); fill: #22C55E; }
         45% { opacity: 0.9; fill: #D1FAE5; }
@@ -62,14 +62,14 @@
       }
       @keyframes sweep {
         0% { transform: translateY(-28px); opacity: 0.95; }
-        92% { transform: translateY(442px); opacity: 0.95; }
-        100% { transform: translateY(454px); opacity: 0; }
+        92% { transform: translateY(469px); opacity: 0.95; }
+        100% { transform: translateY(481px); opacity: 0; }
       }
       @keyframes loopScan {
         0% { transform: translateY(-20px); opacity: 0; }
         15% { opacity: 0.25; }
         85% { opacity: 0.25; }
-        100% { transform: translateY(448px); opacity: 0; }
+        100% { transform: translateY(475px); opacity: 0; }
       }
       @keyframes pulse {
         0%, 100% { opacity: 1; }
@@ -86,71 +86,79 @@
   </defs>
 
   <!-- Pure pitch-black armored window -->
-  <rect x="1" y="1" width="498" height="510" rx="14" ry="14" fill="#000000" stroke="url(#bdrGrad)" stroke-width="1.6" />
+  <rect x="1" y="1" width="508" height="531" rx="14" ry="14" fill="#000000" stroke="url(#bdrGrad)" stroke-width="1.6" />
 
   <!-- Header bar -->
-  <path d="M 1 15 Q 1 1 15 1 L 485 1 Q 499 1 499 15 L 499 40 L 1 40 Z" fill="url(#hdrGrad)" />
-  <line x1="1" y1="40" x2="499" y2="40" stroke="#1F2E27" stroke-width="1.2" />
+  <path d="M 1 15 Q 1 1 15 1 L 495 1 Q 509 1 509 15 L 509 40 L 1 40 Z" fill="url(#hdrGrad)" />
+  <line x1="1" y1="40" x2="509" y2="40" stroke="#1F2E27" stroke-width="1.2" />
 
   <!-- Minimal armor dots -->
   <circle cx="22" cy="20.5" r="4.5" fill="#16A34A" />
   <circle cx="38" cy="20.5" r="4.5" fill="#6B7280" />
   <circle cx="54" cy="20.5" r="4.5" fill="#22C55E" />
 
-  <text class="title" x="250.0" y="24" text-anchor="middle">dushyant.ascii</text>
-  <circle class="blink" cx="418" cy="20.5" r="3.2" fill="#22C55E" />
-  <text class="status" x="428" y="24">LIVE</text>
+  <text class="title" x="255.0" y="24" text-anchor="middle">dushyant_full.ascii</text>
+  <circle class="blink" cx="428" cy="20.5" r="3.2" fill="#22C55E" />
+  <text class="status" x="438" y="24">LIVE</text>
 
-  <!-- ASCII portrait body -->
+  <!-- Full ASCII portrait body -->
   <g clip-path="url(#bodyClip)">
-    <text class="ascii r0" x="22" y="64.6" xml:space="preserve">}[?[{)||tj/1]+;i???][((]!i)n)[|ff()YmLYXYCmbwpW#kB$@$$$$@@@@$$$$$@$BM&amp;Makdwm</text>
-    <text class="ascii r1" x="22" y="75.2" xml:space="preserve">?I+!!I??+!I[?+i!???})f/I:'}rrjftffrzCULpkhZLpbmk%@@@$$$@@@8WMM8&amp;#MW#akwLUYYU</text>
-    <text class="ascii r2" x="22" y="85.8" xml:space="preserve">+++!!I][[I;.'iii+I?1txt:`+}/nu/(tuYcvUp$$$amkadaB$$$$@@@$$$8WW88WW*OYcnrxuXU</text>
-    <text class="ascii r3" x="22" y="96.4" xml:space="preserve">'':''i?]+` `:!]1/({[[/t{{/runj)(jucvuX0h&amp;%opbkkbd#8%$$$$$$@$$$$$WhwJcvnrrrnu</text>
-    <text class="ascii r4" x="22" y="107.0" xml:space="preserve">(1]; `;+!:+{|t/|)}?{tux?}uYXf{})frrrxcYzYCutjt}+;+{|cpoM%@$$$@$Bakqzjxnnnxrr</text>
-    <text class="ascii r5" x="22" y="117.6" xml:space="preserve">)111{[?I++[|jrj/)}]1/xjI(LCv/{(|/tj//Xr`              (q&amp;@$$$@$$$$WLr/fucvrf</text>
-    <text class="ascii r6" x="22" y="128.2" xml:space="preserve">[]]][]]?++!!)rjjjrnrft|[(vcnf/tft({tnnrfxvxt};.       (a$$$$$$$$%hQct{{/jr|)</text>
-    <text class="ascii r7" x="22" y="138.8" xml:space="preserve">1}?!i!!+!!;'1rt|/rvx/)1(trf(1{(tr/{xc)(YQOQCCJXti     +b@@@$B8BWbqOn(}[}]I?]</text>
-    <text class="ascii r8" x="22" y="149.4" xml:space="preserve">!I}}[!''i]!`1x/((rXuf||jcCXj/((tnxfj|'.Ii   ?cmQj[ii; ?*$$$BpOdqZ0Cvt[!;i+{(</text>
-    <text class="ascii r9" x="22" y="160.0" xml:space="preserve">rf([!::i?{I`{f(11tnnjftfnYXczvjttuUYYCQ0LYnnZa#k0QO0Y{tmddhhdwZ0QQ00Y/?i+[)|</text>
-    <text class="ascii r10" x="22" y="170.6" xml:space="preserve">}{1}?!iI{f)+(r)]I[(///|||||/xnxnzq&amp;qCdwvYqpd#MaqLOZr)xzCYvvzQZO0QCJCJXcunxuu</text>
-    <text class="ascii r11" x="22" y="181.2" xml:space="preserve">'![[?;']|nr/YL|]1txr/{[1))(/uYCCCq#kmZOQLQOZOQUvjcU{IcUurfjxvzYYYYYCLLJXvvzX</text>
-    <text class="ascii r12" x="22" y="191.8" xml:space="preserve">?})1];:}tnXCCYuuYzr1I(jjjf/tuYYCO0QZm0Xf/||(({!)YYcnrfffjjxnnuvzUL0QUzvnczzz</text>
-    <text class="ascii r13" x="22" y="202.4" xml:space="preserve">jrnr/{[(fxzJUYJJYut[]vCvxrrnvczXYj[{}+.    +nLLOmxi';)f||/tfjxncXYJJYnrrnnrj</text>
-    <text class="ascii r14" x="22" y="213.0" xml:space="preserve">fjxxj/|jxxucUUcj(tx/)uXuvXYX/][+`       ;jzUczLmqbm} ?1{1)(|trucYUCQQCJJXurf</text>
-    <text class="ascii r15" x="22" y="223.6" xml:space="preserve">JCCUXvcJQOZmqmcrvCwLcXCmQcj1`           [MB&amp;bwbh*@$c `;])tjjjrxvYLLxtnvcvnnn</text>
-    <text class="ascii r16" x="22" y="234.2" xml:space="preserve">8&amp;MbOCQk8$&amp;paoQJOZOQL0ZZZ0t`            )8@B$$$$$$8t   `+1/rnczYUYXccXYXXYUJ</text>
-    <text class="ascii r17" x="22" y="244.8" xml:space="preserve">pdkwLYUOb*qzULUJ0LXC0LL0OO)             |BB8@@@@$m}     `i:?cmdpmmmpdpqqqqpp</text>
-    <text class="ascii r18" x="22" y="255.4" xml:space="preserve">pbo**ooooohbkkho#oba*hhMpxi             1&amp;BB$$$@Mf     `;:  (Ch*ahkbddppppdd</text>
-    <text class="ascii r19" x="22" y="266.0" xml:space="preserve">*M8%%%%%8&amp;W&amp;8B%B$%W&amp;%8&amp;8Q!          '   1a%B$@$WJ]         `Irpaa*#**oaahhhh</text>
-    <text class="ascii r20" x="22" y="276.6" xml:space="preserve">8%B%WM#MMMMMW&amp;&amp;88&amp;##MWomj          `+`  )a@$@@$af+         .:)JZwh#M#*ooo*##</text>
-    <text class="ascii r21" x="22" y="287.2" xml:space="preserve">*M&amp;&amp;&amp;&amp;&amp;8&amp;MM#MMMMMM#*oMkx?.         .+!' (*$@@@$b1;.    `.   ifZkh*M&amp;W#ooM&amp;%B</text>
-    <text class="ascii r22" x="22" y="297.8" xml:space="preserve">WW&amp;&amp;W&amp;8%8MM&amp;&amp;WWMM&amp;&amp;M*8b1`.          '+Iic8$@$$@m!     `'`  .jm&amp;B88%8Wadpk*W&amp;</text>
-    <text class="ascii r23" x="22" y="308.4" xml:space="preserve">aa*oo*#MW&amp;&amp;&amp;W&amp;&amp;&amp;88&amp;88BpI           `:'?jm@$$@B@Q`          ;Co*akaM&amp;Wokdk*M&amp;</text>
-    <text class="ascii r24" x="22" y="319.0" xml:space="preserve">ZZmqdkkbdddbkkha*ab*WWO!           '+`[Qa%$@@8hu           ]Qhbddh#WW#oaa*#M</text>
-    <text class="ascii r25" x="22" y="329.6" xml:space="preserve">pqmZOOOZZZmmmwqqpqwqpZn`            `./M@8$@$8ni          ;1YZmqdbho*oao#M&amp;8</text>
-    <text class="ascii r26" x="22" y="340.2" xml:space="preserve">&amp;W*abqmZO000QLCCLQ0ZOX/'             IX&amp;$B@@$M]          .I)juzULLQmwwqpka*#</text>
-    <text class="ascii r27" x="22" y="350.8" xml:space="preserve">@@@@@B%W*hpmOQQLLQOQY/!  .           +YW@@@B@kI          '}||trnuucUCCQOwdkk</text>
-    <text class="ascii r28" x="22" y="361.4" xml:space="preserve">@$$$$$$$$$BMabq0YXUXu(1rcYf+       :(Co@$@$@@b1       .``'[(11(1[})trxuXCOZZ</text>
-    <text class="ascii r29" x="22" y="372.0" xml:space="preserve">dba#&amp;B@@%8&amp;W&amp;88&amp;okp0z/)rQ*dv' .`   ro%$$$$$@@k).'{vn(`.!?[|jttf|{)|))|fruzJL</text>
-    <text class="ascii r30" x="22" y="382.6" xml:space="preserve">ZOLQZd*&amp;B@B%B@8&amp;8&amp;MhpqOXQopci '' i|h$$@@@%B@$#rudbwdJ' ?|xnxjjrncXYXUOwdbkao</text>
-    <text class="ascii r31" x="22" y="393.2" xml:space="preserve">pqmOQLQZqdo&amp;%%&amp;&amp;%B@B%BWpbWwj'  !uh$$@@@$$%@$8bXChahbwCXcvvYCQ0OmdaW8B$$$$$$$</text>
-    <text class="ascii r32" x="22" y="403.8" xml:space="preserve">pdbbpZQJUUXzCwb*8%%@$$%kdhqY!:U#$$@@$$$@B@*b&amp;#0zub$$$$$8M*M8BBBBB$$@@$@@B%88</text>
-    <text class="ascii r33" x="22" y="414.4" xml:space="preserve">ddbdwOQQQZZOQCUJL0ObMB@*kb*&amp;mw$$@@$$$%*mb8odMaXvC*$@$@$$$$BBBB@B8M**o**ooaaa</text>
-    <text class="ascii r34" x="22" y="425.0" xml:space="preserve">OZwqddpmQJQwZQ00OCcUmW@8#adpoB$$$@%#b0Lwdb#&amp;b0zZ%@B@$$$@@$BMakkbdwmpbbkhaaao</text>
-    <text class="ascii r35" x="22" y="435.6" xml:space="preserve">mZ000ZmZOQ0OQQmdokZmd&amp;@&amp;*adwqbM&amp;8WawLXcXvxYZmd#&amp;&amp;@@@$$$$$$$BMkwmmwqh**####**</text>
-    <text class="ascii r36" x="22" y="446.2" xml:space="preserve">wm00QCCOZZOOOZZwbqOoB@B#wYLwqqd#@az+`!]I;`:IfJd*M8%B@$$$$$$$$BMdOqbao**#MM##</text>
-    <text class="ascii r37" x="22" y="456.8" xml:space="preserve">wm000CUQ0LQOZZQLQ0O#$$$@MqQJCOqaWO/()?I}[??[(rYOb#8@$$$$$$$$$$$BMq0b***#####</text>
-    <text class="ascii r38" x="22" y="467.4" xml:space="preserve">mZ0O0CJQQCCLOOCUJZa%$$$$$@&amp;#o*%*Yxrccf|frnuvuvzCZkMB@$$$$$$$$$@$$8ao****###*</text>
-    <text class="ascii r39" x="22" y="478.0" xml:space="preserve">mmOZZQC0OQCJQOLJCdB$$$$$$$$$$$W0{jQXuzYJJJCQ0OOZmph#8B@@$$$$$$$$@$$Mhao**###</text>
+    <text class="ascii r0" x="20" y="59.4" xml:space="preserve">O/CprZQwkCnn|{){)|[I]]1: `;[!.'i?}   if)j(/cuZZo@@$$@B$$8#qLJJCr|zj)})//{/jvftjuYYnf</text>
+    <text class="ascii r1" x="20" y="68.8" xml:space="preserve">ZkCOQq&amp;bXj((t}/{?!`'! i;:+?{+. `i1'`(?)?XUX0Zba%@@@B8B%%&amp;*wQUn/jx({rfft([{[xCcvuzCLJ</text>
+    <text class="ascii r2" x="20" y="78.2" xml:space="preserve">Y((uvQqUrj(]}?:1{+?I   . .:   .:I('`/t[xxU$WqkW$$$$@W&amp;&amp;*Cn/xYXxjznr))x({!]|cvzujxUQJ</text>
+    <text class="ascii r3" x="20" y="87.6" xml:space="preserve">}jx{jXCzY/{))f|1{?;..`':  ' `!]+i|!|x?]rfvpbJCuYw%B$$$&amp;wjt//xczvcxjjc?(u{[rc1v0YtjJ0</text>
+    <text class="ascii r4" x="20" y="97.0" xml:space="preserve">|Yjjtv0UJUn}I?|Ux+;I}{]I+;`.]t{!]t;Xr+}{1r:.     ]*@@$@*t{xt1[?txt/fnYwJx?f|)z0x[)||</text>
+    <text class="ascii r5" x="20" y="106.4" xml:space="preserve">[}fz|jQd[vv(!IuZXr1{?[I:'`. `({ft??t}?(?|)nJx(:  'W$B@W0{i]+!I(|[ItnfuZw$v!jnu?;!]([</text>
+    <text class="ascii r6" x="20" y="115.8" xml:space="preserve">'[?[?I]?}){Y|1YCJ;+.!ii+i  ``)?tj]/z|[1(|I(+ImX]?;#@omOCf. :]+((+:|u[.Z*p+?1][:;+1|!</text>
+    <text class="ascii r7" x="20" y="125.2" xml:space="preserve">I( i(;]+;+1jx?!|v))`':?}! ']:)'I|{}(tj(Z0OULp8Z0jtJcL0JUU/{|1in||?[t1!]I] i'.'i.!(? </text>
+    <text class="ascii r8" x="20" y="134.6" xml:space="preserve">tu+[z(nf|t(]][1xmbj`.  .! ;fnv?t{![?{zUbbOcYUf(c[r/)fucXUXnvn(j/]i1! {j1?   '.   .  </text>
+    <text class="ascii r9" x="20" y="144.0" xml:space="preserve">crzu0)]]??][}1jXCzt(/{1)):IfXczj`fr|jnc()]. IfU|!}{1(fuUYtff()[x[cQc?)u]. '   .[t{!i</text>
+    <text class="ascii r10" x="20" y="153.4" xml:space="preserve">mQY0#{{})rx/fcJLUr/||xnjx|jnUU)xfxXu)`     L0Cd*+`I{1/uYnun(fxIju|jxUj::+;II[I;i}{I;</text>
+    <text class="ascii r11" x="20" y="162.8" xml:space="preserve">JCQUJczjrUOUzCCYYUYzczhMmvq&amp;qmv0JUZz      ;B$B@8I `[fvzzrcvXzfxhbj}uxrtjcuzxjfj)!!+'</text>
+    <text class="ascii r12" x="20" y="172.2" xml:space="preserve">0ZwOOZQOwwZZwwOO00OZOQ0bbOpaLOqZZwdr      i&amp;@$@1    ]bhqdpqppOQakmQZO0OOZqbq0wpZqbwO</text>
+    <text class="ascii r13" x="20" y="181.6" xml:space="preserve">QQ0wkaaqpdbbbkM#W8*o%Wa&amp;BB%W8B$%8@o`      :M$$q      Xaooakkho*aba#oo#M#***#MkoM*bhM</text>
+    <text class="ascii r14" x="20" y="191.0" xml:space="preserve">XJQLCZkM%8Mabddph*dqk**88W&amp;MMWWMoWj     . 'W$@c      nb#&amp;o*88#a#*ohOXz#B&amp;*&amp;8aqdkLUk*</text>
+    <text class="ascii r15" x="20" y="200.4" xml:space="preserve">unXZwOQYQp#%$$W*kqqdkaoW&amp;&amp;B&amp;8&amp;&amp;8&amp;&amp;I       {B@$j     [#8&amp;8dd&amp;&amp;mc0mZQCCYJXZM*dkCmqxcM*</text>
+    <text class="ascii r16" x="20" y="209.8" xml:space="preserve">0XnUmqOQQJYLqd8$$&amp;*bqZOZqbkkha#aWM;       0$@&amp;}     x*q*8oh#&amp;WW*woWakOLzYp##M#bhQrcX</text>
+    <text class="ascii r17" x="20" y="219.2" xml:space="preserve">pmJczQqmO0Om0Xc0hW$$@ModZQLCQQ00wY       +8B$L      |COqhkaW&amp;WW8#&amp;WhdpMWodh*hbbbZUzv</text>
+    <text class="ascii r18" x="20" y="228.6" xml:space="preserve">qpmCzU0mZ00wqmJCZLQa#$$$@8#bZJzYJ}`      )B@$c     '[)fjXJZbbwZmUXZJuLLqppo##M*a&amp;@%&amp;</text>
+    <text class="ascii r19" x="20" y="238.0" xml:space="preserve">akbdwLXOZO0ZZOQCdZLmUpa#%$$@W#pQz+fm] . (*@@@z ++  !}[ii?1rYJUYCbdkaa#oB$B$$@%%8WJ}t</text>
+    <text class="ascii r20" x="20" y="247.4" xml:space="preserve">kaakpmQJJJL0Om0CwOZOOwmLCq#%@$BBaZY#|  1#$@B$UzkC`+///xXJmdhW@$@$$$$B8W88W#aakZOL|i+</text>
+    <text class="ascii r21" x="20" y="256.8" xml:space="preserve">wbhpwmOJUzzLZ0QLwQZwqwwpwCYC0bMB$$ba(:0$$$@&amp;Wqv#Woqwo#W$$$$$@%W*##ooo*###MbQwha*M&amp;W#</text>
+    <text class="ascii r22" x="20" y="266.2" xml:space="preserve">aaahahdpqOUYL0YQbZmqwmZqdmCJCYUUmB*kba$$BadW#Cv8$$$$%8&amp;hhhaaaakdhhboW&amp;&amp;WW#U??fvULq*M</text>
+    <text class="ascii r23" x="20" y="275.6" xml:space="preserve">*#*kbbdqLJUvuJYm*ZmqqZOQQZOJ0CdZJ88dq#%&amp;0nuzmw8@@@@@Mw0Zho**a*Mo#ah#W#*k0X/ii;;]tj|)</text>
+    <text class="ascii r24" x="20" y="285.0" xml:space="preserve">okqmmmwZ000LUzz0abwppm0OCXCQQ0Z0*$#YJQ80:'. iUa8@@$$$%dZa#MM##M##ohoapwQx(|jj/}I[(){</text>
+    <text class="ascii r25" x="20" y="294.4" xml:space="preserve">B8#akbdpqwZOLUvjJpppqOLOQYJUJQcO%$$&amp;d#d(j{)/trC*@$$$@$$ha######*WdUXmaW@$%#*#aahdZUc</text>
+    <text class="ascii r26" x="20" y="303.8" xml:space="preserve">%&amp;#oakdqqwwmZ0QCYvJpqQJ00JLLULzh$@$$$#]vYz0C0mZq#B@$$$$$kko#MM*obX{?{(xJdM%$$$$$$$B8</text>
+    <text class="ascii r27" x="20" y="313.2" xml:space="preserve">#*ooahkkbpqmO00CQJYL0JYLCXUJUU0M$@$@BciZZJZZmqbhdbB&amp;MBB8kha*obwUv(I[|//1})tnJkM@$$@B</text>
+    <text class="ascii r28" x="20" y="322.6" xml:space="preserve">##**ooahaahkbdbqmZ0QCUCJzczzzvQ%$@@$8x1LqOmwqbhaoW&amp;#*&amp;Wha*kq0XzJCz|[[})|jnxt(}(nJwo8</text>
+    <text class="ascii r29" x="20" y="332.0" xml:space="preserve">WMMMMW&amp;aao#MokhbpqmOQuXYXXXzzxC@$@@$bJuUqqdbhoa#%$8&amp;8#kdpCxz0zxOmOLUzx({})juvzYXnjjr</text>
+    <text class="ascii r30" x="20" y="341.4" xml:space="preserve">MMMW&amp;88MohhahbbqOLJYzjnvcXYXXuQ$@@$8nnvLqpddbkh#%%8B8bCzmkh#Woah*#hbddpOJXzcntnzCZ0X</text>
+    <text class="ascii r31" x="20" y="350.8" xml:space="preserve">@@@@%WMM#adqqwQCCCCJJCYuxvUJXYZ@B$$Mj(tQZbkqwphM88$BhCr[]x0a8W8W&amp;88%&amp;#*****hpOZJuvvj</text>
+    <text class="ascii r32" x="20" y="360.2" xml:space="preserve">MM#oakbbdqwwmZm000LUUYccnnYUYXq@B@$8UttCwpwhZkM&amp;%@BhYxt}?I+{zp*8%%%%BBBB%&amp;&amp;%%B8M*#kZ</text>
+    <text class="ascii r33" x="20" y="369.6" xml:space="preserve">##*ahkkbdpqmZZZ0QLJXcuuXXzznuJbBB$$%CffU0Q0#*q8*&amp;$kUn/?'I}}??)jUqM8888*W8%BBB$$$$$@B</text>
+    <text class="ascii r34" x="20" y="379.0" xml:space="preserve">&amp;88888%opmmO0ZO0LCQ00JYCLCJzx?n@@@$BJ|fJYjCoZbMaddQYUznu)[][[}{1/nUmaW8@@%BBB@@@B8&amp;8</text>
+    <text class="ascii r35" x="20" y="388.4" xml:space="preserve">$$@@B%%&amp;p0ZmZmqpqpkohm0ZZ0QY{ )%$@$B0xjvx(1ZQU*&amp;WQ0O0OZZwYf1[]{1/j//uCk#%$@%%%&amp;8B88B</text>
+    <text class="ascii r36" x="20" y="397.8" xml:space="preserve">B%88%%%8kddbaddbbkakmOQ0OQLCzzco@&amp;@8YvxjrfxnYq*88ow0ZmZZmmZCvrf((//))/|fzw#8888%@%B@</text>
+    <text class="ascii r37" x="20" y="407.2" xml:space="preserve">888%%8W8&amp;bk*kkbkka**hm0OwqmZZQJh@&amp;B%c/(tnzYUjc8B@$aqkpmpmmqqZCzr|)|/()/rf/vZqbW@B@@&amp;</text>
+    <text class="ascii r38" x="20" y="416.6" xml:space="preserve">@@@@@B%&amp;8hb*kbbdbkha*ohbpmOZOcvd@@%@qn{fvCZYz)C8$$Bhd##kdkakdbhOJcj((/tj/(rntrCqk8$B</text>
+    <text class="ascii r39" x="20" y="426.0" xml:space="preserve">8&amp;WM*ohppdwbMhhdddpbabpdkpZ0JucmMBWBBQ?/uvwhdpLZpZdo#*M8*oaha#Wkq0Jvxr/t|1|nYr(|rzm#</text>
+    <text class="ascii r40" x="20" y="435.4" xml:space="preserve">kbkhbdbdpppbao#okbdkhddwQCXurrU*BWo*&amp;X{|Yux0o8&amp;##o*#oa#%%WohaahhkdmLYznvcf{1jXnj/{)j</text>
+    <text class="ascii r41" x="20" y="444.8" xml:space="preserve">#***hddqqwmwdooakbppqZOCXzzvnnuQ#8&amp;oLjftnzUuzqM&amp;&amp;M*aa*#M8&amp;M#oaaaakdqmZ00QUvj({jvnftf</text>
+    <text class="ascii r42" x="20" y="454.2" xml:space="preserve">#**#abbpdpwwdabddpmO0Q00Q00QJuvwo$$O|jt{1tcXf}xq#M**#**o*8$%M#W*oaahhhbqmZOJzj{(uf(f</text>
+    <text class="ascii r43" x="20" y="463.6" xml:space="preserve">M##MohhkbdddddddpqZO00mqqqm0LuC#kB@qxXrxj}|)ff+Izh*M*o**h#8@B8M##*ooo*#hdddmCXzcnf||</text>
+    <text class="ascii r44" x="20" y="473.0" xml:space="preserve">WM###ahohbkhkpdbdqwwmZOwdwQLLYObC&amp;$qCzcUzf}[jf? ]fQWaa*ooao8$%*o#M*ao*#oakbddw0JUXur</text>
+    <text class="ascii r45" x="20" y="482.4" xml:space="preserve">M###MWM#*akdbkpdbka*apwqpqwm0UO%$@ZnJ00Czj(({:]|j[]Up*ahaao#8BB#MM*oo*o**okbbbpwZ0Uc</text>
+    <text class="ascii r46" x="20" y="491.8" xml:space="preserve">##*oo*#*hkbqqkkkbh#W#kbdpddpwCCOUzcZqddwCcx{?iI+[?]ffXwaoooo*W%$8#MW*hhooahkkkkkbpZ0</text>
+    <text class="ascii r47" x="20" y="501.2" xml:space="preserve">aooaha*obdkpqkpdba#*kbkddkkdqbwCQ0do*admQUv(}]1+:!+nr(jZaaooo*#%8W#*o*oaaaooakhhkdqw</text>
     <!-- Initial hacker decode scanner beam -->
-    <rect class="beam" x="1" y="52" width="498" height="24" fill="url(#scanBeam)" />
+    <rect class="beam" x="1" y="48" width="508" height="24" fill="url(#scanBeam)" />
     <!-- Subtle continuous ambient scanline -->
-    <rect class="ambient-scan" x="1" y="52" width="498" height="14" fill="url(#scanBeam)" opacity="0" />
+    <rect class="ambient-scan" x="1" y="48" width="508" height="14" fill="url(#scanBeam)" opacity="0" />
   </g>
 
   <!-- Footer bar -->
-  <line x1="1" y1="486" x2="499" y2="486" stroke="#1F2E27" stroke-width="1" />
-  <text class="footer-meta" x="22" y="502">$ decode --portrait --bw-ascii</text>
-  <text class="status" x="478" y="502" text-anchor="end">100%</text>
+  <line x1="1" y1="507" x2="509" y2="507" stroke="#1F2E27" stroke-width="1" />
+  <text class="footer-meta" x="20" y="523">$ decode --full --bw-ascii</text>
+  <text class="status" x="490" y="523" text-anchor="end">100%</text>
 </svg>

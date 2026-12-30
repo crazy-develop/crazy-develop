@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 489 599" width="489" height="599" role="img" aria-label="Animated Black and White ASCII Hacker Portrait of Dushyant Saini">
+  <defs>
+    <linearGradient id="hdrGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0A0F0D" />
+      <stop offset="50%" stop-color="#111815" />
+      <stop offset="100%" stop-color="#0A0F0D" />
+    </linearGradient>
+    <linearGradient id="bdrGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22C55E" stop-opacity="0.75" />
+      <stop offset="50%" stop-color="#4B5563" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#16A34A" stop-opacity="0.75" />
+    </linearGradient>
+    <linearGradient id="scanBeam" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22C55E" stop-opacity="0" />
+      <stop offset="70%" stop-color="#22C55E" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.95" />
+    </linearGradient>
+    <clipPath id="bodyClip">
+      <rect x="1" y="40" width="487" height="558" />
+    </clipPath>
+    <style>
+      .title {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+        font-size: 11.5px;
+        font-weight: 600;
+        fill: #9CA3AF;
+      }
+      .status {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+        font-size: 10px;
+        font-weight: 700;
+        fill: #22C55E;
+        letter-spacing: 1px;
+      }
+      .ascii {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+        font-size: 11px;
+        font-weight: 600;
+        fill: #F3F4F6;
+        letter-spacing: 0px;
+      }
+      .footer-meta {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+        font-size: 10.5px;
+        fill: #6B7280;
+        letter-spacing: 0.6px;
+      }
+      .beam {
+        animation: sweep 3.6s linear 1 forwards;
+      }
+      .ambient-scan {
+        animation: loopScan 6s ease-in-out 4.0s infinite;
+      }
+      .blink {
+        animation: pulse 1.6s ease-in-out infinite;
+      }
+      .r0{animation:decode 0.35s ease-out 0.0s both;}.r1{animation:decode 0.35s ease-out 0.07s both;}.r2{animation:decode 0.35s ease-out 0.15s both;}.r3{animation:decode 0.35s ease-out 0.22s both;}.r4{animation:decode 0.35s ease-out 0.3s both;}.r5{animation:decode 0.35s ease-out 0.37s both;}.r6{animation:decode 0.35s ease-out 0.45s both;}.r7{animation:decode 0.35s ease-out 0.52s both;}.r8{animation:decode 0.35s ease-out 0.6s both;}.r9{animation:decode 0.35s ease-out 0.67s both;}.r10{animation:decode 0.35s ease-out 0.74s both;}.r11{animation:decode 0.35s ease-out 0.82s both;}.r12{animation:decode 0.35s ease-out 0.89s both;}.r13{animation:decode 0.35s ease-out 0.97s both;}.r14{animation:decode 0.35s ease-out 1.04s both;}.r15{animation:decode 0.35s ease-out 1.12s both;}.r16{animation:decode 0.35s ease-out 1.19s both;}.r17{animation:decode 0.35s ease-out 1.27s both;}.r18{animation:decode 0.35s ease-out 1.34s both;}.r19{animation:decode 0.35s ease-out 1.41s both;}.r20{animation:decode 0.35s ease-out 1.49s both;}.r21{animation:decode 0.35s ease-out 1.56s both;}.r22{animation:decode 0.35s ease-out 1.64s both;}.r23{animation:decode 0.35s ease-out 1.71s both;}.r24{animation:decode 0.35s ease-out 1.79s both;}.r25{animation:decode 0.35s ease-out 1.86s both;}.r26{animation:decode 0.35s ease-out 1.93s both;}.r27{animation:decode 0.35s ease-out 2.01s both;}.r28{animation:decode 0.35s ease-out 2.08s both;}.r29{animation:decode 0.35s ease-out 2.16s both;}.r30{animation:decode 0.35s ease-out 2.23s both;}.r31{animation:decode 0.35s ease-out 2.31s both;}.r32{animation:decode 0.35s ease-out 2.38s both;}.r33{animation:decode 0.35s ease-out 2.46s both;}.r34{animation:decode 0.35s ease-out 2.53s both;}.r35{animation:decode 0.35s ease-out 2.6s both;}.r36{animation:decode 0.35s ease-out 2.68s both;}.r37{animation:decode 0.35s ease-out 2.75s both;}.r38{animation:decode 0.35s ease-out 2.83s both;}.r39{animation:decode 0.35s ease-out 2.9s both;}.r40{animation:decode 0.35s ease-out 2.98s both;}.r41{animation:decode 0.35s ease-out 3.05s both;}.r42{animation:decode 0.35s ease-out 3.13s both;}.r43{animation:decode 0.35s ease-out 3.2s both;}
+      @keyframes decode {
+        0% { opacity: 0; transform: translateX(-4px); fill: #22C55E; }
+        45% { opacity: 0.9; fill: #D1FAE5; }
+        100% { opacity: 1; transform: translateX(0); fill: #F3F4F6; }
+      }
+      @keyframes sweep {
+        0% { transform: translateY(-28px); opacity: 0.95; }
+        92% { transform: translateY(519px); opacity: 0.95; }
+        100% { transform: translateY(531px); opacity: 0; }
+      }
+      @keyframes loopScan {
+        0% { transform: translateY(-20px); opacity: 0; }
+        15% { opacity: 0.28; }
+        85% { opacity: 0.28; }
+        100% { transform: translateY(525px); opacity: 0; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.25; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .beam, .ambient-scan, .blink, .ascii {
+          animation: none !important;
+          opacity: 1 !important;
+        }
+        .beam, .ambient-scan { display: none; }
+      }
+    </style>
+  </defs>
+
+  <!-- Pure pitch-black armored window -->
+  <rect x="1" y="1" width="487" height="597" rx="14" ry="14" fill="#000000" stroke="url(#bdrGrad)" stroke-width="1.6" />
+
+  <!-- Header bar -->
+  <path d="M 1 15 Q 1 1 15 1 L 474 1 Q 488 1 488 15 L 488 40 L 1 40 Z" fill="url(#hdrGrad)" />
+  <line x1="1" y1="40" x2="488" y2="40" stroke="#1F2E27" stroke-width="1.2" />
+
+  <!-- Minimal armor dots -->
+  <circle cx="22" cy="20.5" r="4.5" fill="#16A34A" />
+  <circle cx="38" cy="20.5" r="4.5" fill="#6B7280" />
+  <circle cx="54" cy="20.5" r="4.5" fill="#22C55E" />
+
+  <text class="title" x="244.5" y="24" text-anchor="middle">portrait.ascii</text>
+  <circle class="blink" cx="401" cy="20.5" r="3.2" fill="#22C55E" />
+  <text class="status" x="411" y="24">LIVE</text>
+
+  <!-- ASCII portrait body -->
+  <g clip-path="url(#bodyClip)">
+    <text class="ascii r0" x="24" y="71.4" xml:space="preserve">::.:...         ..     .  . :.:=:-++#*%%@@%%%%%%%#*+=---::.::..:</text>
+    <text class="ascii r1" x="24" y="82.8" xml:space="preserve">..  ..                 :  ::..-=+#+**%@@%@%%%%%*+=-==-.:-:::.-:.</text>
+    <text class="ascii r2" x="24" y="94.2" xml:space="preserve">..:...                 :  :: :-:*@****#%@@@%%%#-:..:-=--=--:-. :</text>
+    <text class="ascii r3" x="24" y="105.6" xml:space="preserve">...:-:    .       .:.  - =- ...:.       -%@%@%#-.:-.:..--:::-:+=</text>
+    <text class="ascii r4" x="24" y="117.0" xml:space="preserve">.  -+-:.....       :.:.. -. ...::--.     %%%@%#: ..   .:..:-:-*+</text>
+    <text class="ascii r5" x="24" y="128.4" xml:space="preserve">- :=+=             : -: .-. .....:.:*.   @@#**+-    . :.  :-. +#</text>
+    <text class="ascii r6" x="24" y="139.8" xml:space="preserve">-:  :- .    ..     . .:..::-.=+==-=#%++::+=++===: .:  -.: .:: ..</text>
+    <text class="ascii r7" x="24" y="151.2" xml:space="preserve">....-+*-        .:-: :. . .-=*#*==+=::= -:.:--===---:.-.. .  .:.</text>
+    <text class="ascii r8" x="24" y="162.6" xml:space="preserve">...-=+=:.:...:  .-=--: ::::--:..   .:+. ...::-==-:-::..- =+- .-.</text>
+    <text class="ascii r9" x="24" y="174.0" xml:space="preserve">::==+=-::::---::--+-.-:-=-:      :*=+##   ...-=---:.-: --.::=-  </text>
+    <text class="ascii r10" x="24" y="185.4" xml:space="preserve">========---*##=-##+=-+==+=       +@%%@#    :-==----=-:=#*:.--:::</text>
+    <text class="ascii r11" x="24" y="196.8" xml:space="preserve">*****+++***+*#**#*+**+**#:       +%%@%      *#*******++#**+**+*+</text>
+    <text class="ascii r12" x="24" y="208.2" xml:space="preserve">***##%%##%%#%%%%%%%@@%%%#        =@%@-      :*##########*#%###%%</text>
+    <text class="ascii r13" x="24" y="219.6" xml:space="preserve">###***#***##%%%%%######%.        =@%%       -##%#*%%%**##**=-:##</text>
+    <text class="ascii r14" x="24" y="231.0" xml:space="preserve">#%@%%#******###%%%%%%%%@         *@%@      .%##%#+#%#+=++++++==-</text>
+    <text class="ascii r15" x="24" y="242.4" xml:space="preserve">+==*%@%%##*+++++++**#*##        -%%@=      :#+*%###%%%%%#%%##+**</text>
+    <text class="ascii r16" x="24" y="253.8" xml:space="preserve">*+=-=+*#%@@%%#*+++====+:        +@%@       .-==++*#%####+*#*++*#</text>
+    <text class="ascii r17" x="24" y="265.2" xml:space="preserve">*++++*+=*+#%%@@@%#*+==- .:     .#@%%       ... ::-++==-===++=+=*</text>
+    <text class="ascii r18" x="24" y="276.6" xml:space="preserve">+++==*+++=+*++#%@%%%##+::%-   :%@%%@.:=:  ......:-=+*###%%%@%%%%</text>
+    <text class="ascii r19" x="24" y="288.0" xml:space="preserve">+++++*+++***++==+*#%%@@@+#: .+%@@%%%-*#*--=+++#%@@@@@@@%%%%#####</text>
+    <text class="ascii r20" x="24" y="299.4" xml:space="preserve">=++=+*++***+***=====++#%***-@@@%#%*#--@@@@%@@@%%%#####**#**##%%%</text>
+    <text class="ascii r21" x="24" y="310.8" xml:space="preserve">-=+-+#++**+++++*=++=*==%%#*%%%#+=+**+%%%%%%#*++*##########*#%%##</text>
+    <text class="ascii r22" x="24" y="322.2" xml:space="preserve">=--=*#*+***++===++++*+#%#==+##.    :*%%@@%%%%*+###%###%######**+</text>
+    <text class="ascii r23" x="24" y="333.6" xml:space="preserve">+==--+*****=++=-==+=-+%@@#+*%-.. ...-+%@@@@%@@###########*=+*##%</text>
+    <text class="ascii r24" x="24" y="345.0" xml:space="preserve">+++===-=**+=+++=+===-#@%@@@@:.+-===+++*%%%@@@%@#*#######*=. .:-+</text>
+    <text class="ascii r25" x="24" y="356.4" xml:space="preserve">++++=+===++-+==-+===+%@%@%%+ =*=++++*****%%#%%%#*####*+=-. .:::.</text>
+    <text class="ascii r26" x="24" y="367.8" xml:space="preserve">*****+++++====------*%@%@@%-.-*++*+**###%%##%%#*##*+=-===-:....:</text>
+    <text class="ascii r27" x="24" y="379.2" xml:space="preserve">##*#***+++--=======:*@@@@@#==:*+***####%@%%%#***+--++--*++===-:.</text>
+    <text class="ascii r28" x="24" y="390.6" xml:space="preserve">#***++====-----==-=-*@%@@%-:-=*+******#%%%%%*=-=*##%%###%##*****</text>
+    <text class="ascii r29" x="24" y="402.0" xml:space="preserve">**++========---====-*%%@@%::.=+*#*++*##%%@%*=-. .-+#%%%%%%%%%###</text>
+    <text class="ascii r30" x="24" y="413.4" xml:space="preserve">*++*++++===-----=-==#%%@@%=-:=+*+*#+#%%%@%*-::...  .-+*%%%%%%%%%</text>
+    <text class="ascii r31" x="24" y="424.8" xml:space="preserve">+++++====---====----*%%@@%=:.=+==*#**%*#%*--:.   .. ..:-+*##%%##</text>
+    <text class="ascii r32" x="24" y="436.2" xml:space="preserve">++++++++**+=++=+=-. =@%@@%+:.==-.**+*%#*++=+===-:. .....::-=*#%@</text>
+    <text class="ascii r33" x="24" y="447.6" xml:space="preserve">*******##*+++++==-. -%@%@%==:-::.:+=+##%+++++++**=-:....:::.:-=+</text>
+    <text class="ascii r34" x="24" y="459.0" xml:space="preserve">##****###*+==+++++++=#%#%%--:::--=-=#%%%%*+**+++++++=--:..:::..:</text>
+    <text class="ascii r35" x="24" y="470.4" xml:space="preserve">******####*****++++=-#@%%%+::.--+==.:%%@@%**********+++--::...::</text>
+    <text class="ascii r36" x="24" y="481.8" xml:space="preserve">##*******##****+++=--*%%#@%+..--+*++-=#######%#*######%*+=-:::::</text>
+    <text class="ascii r37" x="24" y="493.2" xml:space="preserve">#####****#****++=--:+#%%##@+..--:+##%#**+*####%%%######***+=--::</text>
+    <text class="ascii r38" x="24" y="504.6" xml:space="preserve">*#####*****++=----:--*%%###-::-----*%%%%%#####%%%########**+++==</text>
+    <text class="ascii r39" x="24" y="516.0" xml:space="preserve">**#*****+++++==+===--+#%@*:::..:-=-::+##########%%%########*****</text>
+    <text class="ascii r40" x="24" y="527.4" xml:space="preserve">*******+++++****++=:+##%%*:=-::..:::. :+#########%%%%%%#########</text>
+    <text class="ascii r41" x="24" y="538.8" xml:space="preserve">#*****+++++++**+===-**=%@*+=-==-. .-:  .-+%########@@%##########</text>
+    <text class="ascii r42" x="24" y="550.2" xml:space="preserve">*******###*++**++++=*%%%*-=+++=-:.:  ..: .=*#######%%%%#########</text>
+    <text class="ascii r43" x="24" y="561.6" xml:space="preserve">**#****#%#********+=+*+=-+****+=-:.  . .. ::=**######%%%%##%##*#</text>
+    <!-- Initial hacker decode scanner beam -->
+    <rect class="beam" x="1" y="58" width="487" height="24" fill="url(#scanBeam)" />
+    <!-- Subtle continuous ambient scanline -->
+    <rect class="ambient-scan" x="1" y="58" width="487" height="14" fill="url(#scanBeam)" opacity="0" />
+  </g>
+
+  <!-- Footer bar -->
+  <line x1="1" y1="571" x2="488" y2="571" stroke="#1F2E27" stroke-width="1" />
+  <text class="footer-meta" x="24" y="588">$ ./render --mode=bw-ascii --subject=dushyant</text>
+  <text class="status" x="465" y="588" text-anchor="end">OK</text>
+</svg>

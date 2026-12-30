@@ -1,45 +1,49 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Dushyant Saini - Full-Stack Developer">
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" />
-      <stop offset="52%" stop-color="#F2F7FF" />
-      <stop offset="100%" stop-color="#E0EEFF" />
+      <stop offset="0%" stop-color="#0B0F1A" />
+      <stop offset="50%" stop-color="#0E1324" />
+      <stop offset="100%" stop-color="#141022" />
     </linearGradient>
 
-    <linearGradient id="blueAccent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#1D4ED8" />
-      <stop offset="50%" stop-color="#0B5FFF" />
-      <stop offset="100%" stop-color="#0EA5E9" />
+    <linearGradient id="redBlueGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EF4444" />
+      <stop offset="50%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#3B82F6" />
     </linearGradient>
 
-    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0.16" />
-      <stop offset="50%" stop-color="#0EA5E9" stop-opacity="0.22" />
-      <stop offset="100%" stop-color="#1D4ED8" stop-opacity="0.16" />
+    <linearGradient id="waveRedBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EF4444" stop-opacity="0.28" />
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0.30" />
     </linearGradient>
 
-    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0B5FFF" stop-opacity="0.92" />
-      <stop offset="50%" stop-color="#1D4ED8" stop-opacity="0.95" />
-      <stop offset="100%" stop-color="#0284C7" stop-opacity="0.92" />
+    <linearGradient id="waveSolid" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#DC2626" stop-opacity="0.88" />
+      <stop offset="52%" stop-color="#1E1B4B" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#1D4ED8" stop-opacity="0.90" />
     </linearGradient>
 
-    <radialGradient id="glowLeft" cx="18%" cy="22%" r="48%">
-      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.20" />
-      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0" />
+    <radialGradient id="glowRed" cx="16%" cy="30%" r="48%">
+      <stop offset="0%" stop-color="#EF4444" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#EF4444" stop-opacity="0" />
     </radialGradient>
 
-    <radialGradient id="glowRight" cx="84%" cy="55%" r="44%">
-      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.22" />
-      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0" />
+    <radialGradient id="glowBlue" cx="84%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0" />
     </radialGradient>
 
-    <pattern id="dotGrid" width="26" height="26" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.15" fill="#2563EB" fill-opacity="0.10" />
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2E8F0" fill-opacity="0.08" />
     </pattern>
 
-    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="130%">
-      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#1D4ED8" flood-opacity="0.12" />
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
     </filter>
 
     <clipPath id="rounded">
@@ -51,7 +55,7 @@
         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
         font-size: 56px;
         font-weight: 800;
-        fill: #0F172A;
+        fill: #FFFFFF;
         letter-spacing: -1.2px;
         animation: fadeSlide 0.85s ease-out both;
       }
@@ -59,22 +63,22 @@
         font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
         font-size: 18px;
         font-weight: 500;
-        fill: #1E40AF;
-        letter-spacing: 0.35px;
+        fill: #CBD5E1;
+        letter-spacing: 0.4px;
         animation: fadeSlide 1.05s ease-out both;
       }
       .badge-text {
         font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
         font-size: 11.5px;
         font-weight: 700;
-        fill: #1D4ED8;
-        letter-spacing: 1.4px;
+        fill: #F8FAFC;
+        letter-spacing: 1.5px;
       }
-      .orb-1 {
+      .orb-red {
         animation: floatA 8s ease-in-out infinite;
         transform-origin: center;
       }
-      .orb-2 {
+      .orb-blue {
         animation: floatB 10s ease-in-out infinite;
         transform-origin: center;
       }
@@ -97,7 +101,7 @@
       }
       @keyframes floatA {
         0%, 100% { transform: translate(0px, 0px); }
-        50% { transform: translate(20px, -10px); }
+        50% { transform: translate(22px, -10px); }
       }
       @keyframes floatB {
         0%, 100% { transform: translate(0px, 0px); }
@@ -109,7 +113,7 @@
       }
       @keyframes pulse {
         0%, 100% { opacity: 1; }
-        50% { opacity: 0.35; }
+        50% { opacity: 0.3; }
       }
       @keyframes blink {
         0%, 49% { opacity: 1; }
@@ -117,12 +121,12 @@
       }
       @keyframes scan {
         0% { transform: translateX(-260px); opacity: 0; }
-        15% { opacity: 0.9; }
-        85% { opacity: 0.9; }
+        15% { opacity: 0.95; }
+        85% { opacity: 0.95; }
         100% { transform: translateX(1260px); opacity: 0; }
       }
       @media (prefers-reduced-motion: reduce) {
-        .title, .subtitle, .orb-1, .orb-2, .wave-path, .pulse-dot, .cursor, .scanline {
+        .title, .subtitle, .orb-red, .orb-blue, .wave-path, .pulse-dot, .cursor, .scanline {
           animation: none !important;
         }
       }
@@ -130,27 +134,26 @@
   </defs>
 
   <g clip-path="url(#rounded)">
-    <!-- Soft white-to-ice-blue backdrop -->
+    <!-- Deep obsidian backdrop -->
     <rect width="1200" height="260" fill="url(#bgGrad)" />
     <rect width="1200" height="260" fill="url(#dotGrid)" />
 
-    <!-- Soft ambient blue glow orbs -->
-    <ellipse class="orb-1" cx="220" cy="60" rx="340" ry="180" fill="url(#glowLeft)" />
-    <ellipse class="orb-2" cx="980" cy="140" rx="380" ry="190" fill="url(#glowRight)" />
+    <!-- Dual Red & Blue ambient glows -->
+    <ellipse class="orb-red" cx="195" cy="75" rx="340" ry="185" fill="url(#glowRed)" />
+    <ellipse class="orb-blue" cx="1005" cy="95" rx="360" ry="190" fill="url(#glowBlue)" />
 
-    <!-- Subtle decorative geometric rings -->
-    <circle cx="1090" cy="54" r="95" fill="none" stroke="#3B82F6" stroke-opacity="0.10" stroke-width="1.5" />
-    <circle cx="1090" cy="54" r="62" fill="none" stroke="#0EA5E9" stroke-opacity="0.14" stroke-width="1.2" />
-    <circle cx="100" cy="195" r="78" fill="none" stroke="#2563EB" stroke-opacity="0.09" stroke-width="1.5" />
+    <!-- Subtle dual corner brackets -->
+    <path d="M 32 54 L 32 32 L 54 32" fill="none" stroke="#EF4444" stroke-opacity="0.65" stroke-width="2" stroke-linecap="round" />
+    <path d="M 1168 54 L 1168 32 L 1146 32" fill="none" stroke="#3B82F6" stroke-opacity="0.7" stroke-width="2" stroke-linecap="round" />
 
-    <!-- Top royal blue accent bar with shimmer -->
-    <rect x="0" y="0" width="1200" height="4" fill="url(#blueAccent)" />
-    <rect class="scanline" x="0" y="0" width="220" height="4" fill="#FFFFFF" opacity="0.85" />
+    <!-- Top dual-color shimmer border -->
+    <rect x="0" y="0" width="1200" height="4" fill="url(#redBlueGrad)" />
+    <rect class="scanline" x="0" y="0" width="220" height="4" fill="#FFFFFF" opacity="0.85" filter="url(#glow)" />
 
     <!-- Glass status pill -->
-    <g transform="translate(465, 38)" filter="url(#softShadow)">
-      <rect x="0" y="0" width="270" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.92" stroke="#BFDBFE" stroke-width="1.2" />
-      <circle class="pulse-dot" cx="22" cy="15" r="4.5" fill="#0B5FFF" />
+    <g transform="translate(465, 38)">
+      <rect x="0" y="0" width="270" height="30" rx="15" fill="#0B0F1A" fill-opacity="0.78" stroke="url(#redBlueGrad)" stroke-width="1.2" />
+      <circle class="pulse-dot" cx="22" cy="15" r="4.5" fill="#EF4444" />
       <text class="badge-text" x="36" y="19">OPEN TO COLLABORATE</text>
     </g>
 
@@ -159,20 +162,20 @@
       Dushyant Saini
     </text>
 
-    <!-- Crisp accent underline -->
-    <rect x="520" y="142" width="160" height="4" rx="2" fill="url(#blueAccent)" />
+    <!-- Red-Blue accent bar -->
+    <rect x="515" y="142" width="170" height="4" rx="2" fill="url(#redBlueGrad)" filter="url(#glow)" />
 
     <!-- Subtitle -->
     <text class="subtitle" x="600" y="178" text-anchor="middle">
       Full-Stack Developer  •  CSE Undergraduate  •  Tech Explorer
-      <tspan class="cursor" fill="#0B5FFF"> |</tspan>
+      <tspan class="cursor" fill="#EF4444"> _</tspan>
     </text>
 
     <!-- Layered bottom waves -->
-    <path class="wave-path" d="M 0 212 Q 200 188 400 212 T 800 212 T 1200 212 L 1280 212 L 1280 260 L 0 260 Z" fill="url(#waveGrad1)" />
-    <path d="M 0 232 Q 300 214 600 232 T 1200 232 L 1200 260 L 0 260 Z" fill="url(#waveGrad2)" />
+    <path class="wave-path" d="M 0 212 Q 200 188 400 212 T 800 212 T 1200 212 L 1280 212 L 1280 260 L 0 260 Z" fill="url(#waveRedBlue)" />
+    <path d="M 0 232 Q 300 214 600 232 T 1200 232 L 1200 260 L 0 260 Z" fill="url(#waveSolid)" />
 
-    <!-- Outer crisp border -->
-    <rect x="0.75" y="0.75" width="1198.5" height="258.5" rx="18" ry="18" fill="none" stroke="#BFDBFE" stroke-width="1.5" />
+    <!-- Outer subtle border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="258.5" rx="18" ry="18" fill="none" stroke="#1E293B" stroke-width="1.5" />
   </g>
 </svg>

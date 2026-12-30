@@ -1,22 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" role="img" aria-label="Footer wave">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" role="img" aria-label="Doctor Doom footer wave">
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0B0F1A" />
-      <stop offset="50%" stop-color="#111827" />
-      <stop offset="100%" stop-color="#0B0F1A" />
+      <stop offset="0%" stop-color="#000000" />
+      <stop offset="50%" stop-color="#050B08" />
+      <stop offset="100%" stop-color="#000000" />
     </linearGradient>
     <linearGradient id="waveBack" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#EF4444" stop-opacity="0.32" />
-      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.22" />
-      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0.32" />
+      <stop offset="0%" stop-color="#064E3B" stop-opacity="0.38" />
+      <stop offset="50%" stop-color="#22C55E" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#064E3B" stop-opacity="0.38" />
     </linearGradient>
     <linearGradient id="waveFront" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#DC2626" stop-opacity="0.90" />
-      <stop offset="50%" stop-color="#1E1B4B" stop-opacity="0.92" />
-      <stop offset="100%" stop-color="#2563EB" stop-opacity="0.90" />
+      <stop offset="0%" stop-color="#052E16" stop-opacity="0.96" />
+      <stop offset="50%" stop-color="#15803D" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#052E16" stop-opacity="0.96" />
     </linearGradient>
     <clipPath id="footerClip">
-      <rect x="0" y="0" width="1200" height="120" rx="16" ry="16" />
+      <rect x="0" y="0" width="1200" height="120" rx="14" ry="14" />
     </clipPath>
     <style>
       .wave1 { animation: drift 9s ease-in-out infinite alternate; }
@@ -24,9 +24,9 @@
       .foot-text {
         font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
         font-size: 13px;
-        font-weight: 600;
-        fill: #F8FAFC;
-        letter-spacing: 0.7px;
+        font-weight: 700;
+        fill: #E5E7EB;
+        letter-spacing: 1px;
       }
       @keyframes drift {
         from { transform: translateX(0px); }
@@ -47,8 +47,8 @@
     <path class="wave1" d="M 0 38 Q 200 14 400 38 T 800 38 T 1200 38 L 1280 38 L 1280 120 L -40 120 Z" fill="url(#waveBack)" />
     <path class="wave2" d="M -40 58 Q 180 34 380 58 T 780 58 T 1240 58 L 1240 120 L -40 120 Z" fill="url(#waveFront)" />
     <text class="foot-text" x="600" y="96" text-anchor="middle">
-      Crafted with precision by Dushyant Saini  •  Red × Blue Edition
+      FORGED IN CODE BY DUSHYANT SAINI  •  DOOM EDITION
     </text>
-    <rect x="0.75" y="0.75" width="1198.5" height="118.5" rx="16" ry="16" fill="none" stroke="#1E293B" stroke-width="1.5" />
+    <rect x="0.75" y="0.75" width="1198.5" height="118.5" rx="14" ry="14" fill="none" stroke="#1F2E27" stroke-width="1.5" />
   </g>
 </svg>

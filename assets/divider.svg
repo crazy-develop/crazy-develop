@@ -1,20 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 12" width="1200" height="12" role="presentation">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 14" width="1200" height="14" role="presentation">
   <defs>
     <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#EF4444" stop-opacity="0" />
-      <stop offset="28%" stop-color="#EF4444" stop-opacity="0.85" />
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.95" />
-      <stop offset="72%" stop-color="#3B82F6" stop-opacity="0.85" />
-      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0" />
+      <stop offset="0%" stop-color="#000000" stop-opacity="0" />
+      <stop offset="25%" stop-color="#374151" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#22C55E" stop-opacity="1" />
+      <stop offset="75%" stop-color="#374151" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
     </linearGradient>
     <linearGradient id="shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.95" />
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="0%" stop-color="#4ADE80" stop-opacity="0" />
+      <stop offset="50%" stop-color="#4ADE80" stop-opacity="1" />
+      <stop offset="100%" stop-color="#4ADE80" stop-opacity="0" />
     </linearGradient>
     <style>
       .runner {
-        animation: slide 4s ease-in-out infinite;
+        animation: slide 4.2s ease-in-out infinite;
       }
       @keyframes slide {
         0% { transform: translateX(-220px); }
@@ -25,8 +25,7 @@
       }
     </style>
   </defs>
-  <rect x="60" y="5" width="1080" height="2" rx="1" fill="url(#lineGrad)" />
-  <rect class="runner" x="0" y="4.5" width="220" height="3" rx="1.5" fill="url(#shimmer)" />
-  <circle cx="592" cy="6" r="2.6" fill="#EF4444" />
-  <circle cx="608" cy="6" r="2.6" fill="#3B82F6" />
+  <rect x="60" y="6" width="1080" height="1.8" rx="1" fill="url(#lineGrad)" />
+  <rect class="runner" x="0" y="5.5" width="220" height="2.8" rx="1.4" fill="url(#shimmer)" />
+  <polygon points="600,2 606,7 600,12 594,7" fill="#22C55E" stroke="#000000" stroke-width="1" />
 </svg>

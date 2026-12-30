@@ -1,47 +1,47 @@
 <!-- =========================================================================
      DUSHYANT SAINI — GITHUB PROFILE README
-     Theme: Crimson Red × Royal Blue (#0B0F1A • #EF4444 • #3B82F6 • #FFFFFF)
-     Style: Premium, Minimal & Aesthetic
+     Theme: Doctor Doom / Latverian Steel (#000000 • #16A34A • #22C55E • #E5E7EB)
+     Style: Armored, Pitch-Black, Minimal & Premium
 ========================================================================== -->
 
 <div align="center">
 
-  <!-- Custom CSS-Animated Red × Blue Hero Banner -->
-  <img width="100%" src="./assets/banner.svg" alt="Dushyant Saini — Full-Stack Developer" />
+  <!-- Custom CSS-Animated Doctor Doom Hero Banner -->
+  <img width="100%" src="./assets/banner.svg" alt="Dushyant Saini — Doctor Doom Edition" />
 
-  <!-- Typing Tagline -->
+  <!-- Typing Tagline (Emerald Green) -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=900&color=EF4444&center=true&vCenter=true&repeat=true&width=720&height=42&lines=Building+scalable+full-stack+web+applications;Designing+bold%2C+clean+%26+reliable+software;Mastering+DSA%2C+system+design+%26+cloud+architecture;Open+to+hackathons%2C+OSS+%26+developer+collaborations" alt="Typing introduction" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=900&color=22C55E&center=true&vCenter=true&repeat=true&width=720&height=42&lines=Engineering+scalable+full-stack+web+applications;Precision+in+architecture.+Dominance+in+execution.;Mastering+DSA%2C+system+design+%26+cloud+infrastructure;Open+to+hackathons%2C+OSS+%26+elite+collaborations" alt="Typing introduction" />
   </a>
 
   <br />
 
-  <!-- Clean Quick Navigation -->
+  <!-- Quick Navigation -->
   <p>
     <a href="#about-me"><strong>About</strong></a> &nbsp;·&nbsp;
     <a href="#current-focus"><strong>Focus</strong></a> &nbsp;·&nbsp;
     <a href="#featured-projects"><strong>Projects</strong></a> &nbsp;·&nbsp;
-    <a href="#tech-toolbox"><strong>Tech Stack</strong></a> &nbsp;·&nbsp;
+    <a href="#tech-toolbox"><strong>Arsenal</strong></a> &nbsp;·&nbsp;
     <a href="#github-analytics"><strong>Analytics</strong></a> &nbsp;·&nbsp;
     <a href="#lets-connect"><strong>Connect</strong></a>
   </p>
 
-  <!-- Alternating Red × Blue Social Badges -->
+  <!-- Pure Black & Doom Emerald Badges -->
   <p>
     <a href="https://github.com/crazy-develop">
-      <img src="https://img.shields.io/badge/GitHub-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+      <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=22C55E" alt="GitHub" />
     </a>
     <a href="mailto:dushyantsaini.whatin@gmail.com">
-      <img src="https://img.shields.io/badge/Email-DC2626?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+      <img src="https://img.shields.io/badge/Email-052E16?style=for-the-badge&logo=gmail&logoColor=4ADE80" alt="Email" />
     </a>
     <a href="https://instagram.com/thedushyant_saini">
-      <img src="https://img.shields.io/badge/Instagram-2563EB?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+      <img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=22C55E" alt="Instagram" />
     </a>
-    <img src="https://img.shields.io/badge/Status-Open_to_Collaborate-0B0F1A?style=for-the-badge&labelColor=DC2626&color=1D4ED8" alt="Status" />
+    <img src="https://img.shields.io/badge/Status-Open_to_Collaborate-000000?style=for-the-badge&labelColor=15803D&color=000000" alt="Status" />
   </p>
 
   <p>
-    <img src="https://visitcount.itsvg.in/api?id=crazy-develop&icon=5&color=4&pretty=true" alt="Profile views" />
+    <img src="https://visitcount.itsvg.in/api?id=crazy-develop&icon=5&color=3&pretty=true" alt="Profile views" />
   </p>
 
 </div>
@@ -53,11 +53,11 @@
 <a id="about-me"></a>
 ## About Me
 
-> *Build with passion, architect with precision — turning bold ideas into clean, reliable digital products.*
+> *"Precision in architecture. Discipline in code. Dominance in execution."*
 
 <div align="center">
-  <!-- Custom Animated Red × Blue Terminal Profile Card -->
-  <img width="92%" src="./assets/terminal.svg" alt="dushyant@crazy-develop profile.json" />
+  <!-- Pitch-Black Armored Terminal Card -->
+  <img width="92%" src="./assets/terminal.svg" alt="dushyant@latveria profile.json" />
 </div>
 
 <br />
@@ -70,7 +70,7 @@
         <sub>B.Tech in Computer Science &amp; Engineering</sub>
       </td>
       <td align="center" width="50%">
-        <strong>🚀 Specialty</strong><br />
+        <strong>⚡ Specialty</strong><br />
         <sub>Full-Stack Web Apps &amp; Clean UI Engineering</sub>
       </td>
     </tr>
@@ -98,15 +98,15 @@
   <table>
     <tr>
       <td width="33%" align="center" valign="top">
-        <h3>🔴 01 · Build</h3>
-        <p>Clean, responsive, and high-impact web applications from interface to backend APIs.</p>
+        <h3>🟢 01 · Build</h3>
+        <p>Clean, resilient, and high-performance web applications from interface to backend APIs.</p>
       </td>
       <td width="33%" align="center" valign="top">
-        <h3>🔵 02 · Learn</h3>
+        <h3>⚪ 02 · Learn</h3>
         <p>Data structures &amp; algorithms in Java, backend architecture, and scalable system design.</p>
       </td>
       <td width="33%" align="center" valign="top">
-        <h3>🔴 03 · Automate</h3>
+        <h3>🟢 03 · Automate</h3>
         <p>Cloud deployments, GitHub Actions CI/CD pipelines, and smart developer workflows.</p>
       </td>
     </tr>
@@ -121,7 +121,7 @@
 ## Featured Projects
 
 <p align="center">
-  <sub>A curated showcase of my builds — send your repo list to plug in exact project names &amp; live links.</sub>
+  <sub>A curated showcase of builds — drop your repository list to replace placeholders with real project details.</sub>
 </p>
 
 <!-- NOTE: Replace these placeholders with your exact GitHub repository names, descriptions & links -->
@@ -132,7 +132,7 @@
         <h3>01 · Project Name One</h3>
         <p>Brief 1–2 line summary explaining what the project solves, its core features, and its impact.</p>
         <p>
-          <img src="https://img.shields.io/badge/Stack-HTML%20%7C%20CSS%20%7C%20JS-0B0F1A?style=flat-square&labelColor=DC2626&color=1E293B" alt="Tech Stack" />
+          <img src="https://img.shields.io/badge/Stack-HTML%20%7C%20CSS%20%7C%20JS-000000?style=flat-square&labelColor=15803D&color=000000" alt="Tech Stack" />
         </p>
         <p>
           <a href="https://github.com/crazy-develop?tab=repositories"><strong>View Repository →</strong></a>
@@ -142,7 +142,7 @@
         <h3>02 · Project Name Two</h3>
         <p>Brief 1–2 line summary highlighting the logic, architecture, or API integration behind it.</p>
         <p>
-          <img src="https://img.shields.io/badge/Stack-Java%20%7C%20DSA-0B0F1A?style=flat-square&labelColor=2563EB&color=1E293B" alt="Tech Stack" />
+          <img src="https://img.shields.io/badge/Stack-Java%20%7C%20DSA-000000?style=flat-square&labelColor=1F2937&color=000000" alt="Tech Stack" />
         </p>
         <p>
           <a href="https://github.com/crazy-develop?tab=repositories"><strong>View Repository →</strong></a>
@@ -154,7 +154,7 @@
         <h3>03 · Project Name Three</h3>
         <p>Brief 1–2 line summary covering the UI/UX design, hosting platform, and live features.</p>
         <p>
-          <img src="https://img.shields.io/badge/Stack-Firebase%20%7C%20Vercel-0B0F1A?style=flat-square&labelColor=2563EB&color=1E293B" alt="Tech Stack" />
+          <img src="https://img.shields.io/badge/Stack-Firebase%20%7C%20Vercel-000000?style=flat-square&labelColor=1F2937&color=000000" alt="Tech Stack" />
         </p>
         <p>
           <a href="https://github.com/crazy-develop?tab=repositories"><strong>View Repository →</strong></a>
@@ -164,7 +164,7 @@
         <h3>04 · Project Name Four</h3>
         <p>Brief 1–2 line summary about your workflow automation, utility tool, or hackathon build.</p>
         <p>
-          <img src="https://img.shields.io/badge/Stack-GitHub_Actions%20%7C%20n8n-0B0F1A?style=flat-square&labelColor=DC2626&color=1E293B" alt="Tech Stack" />
+          <img src="https://img.shields.io/badge/Stack-GitHub_Actions%20%7C%20n8n-000000?style=flat-square&labelColor=15803D&color=000000" alt="Tech Stack" />
         </p>
         <p>
           <a href="https://github.com/crazy-develop?tab=repositories"><strong>View Repository →</strong></a>
@@ -176,7 +176,7 @@
   <br />
 
   <a href="https://github.com/crazy-develop?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_All_Repositories-DC2626?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories" />
+    <img src="https://img.shields.io/badge/Explore_All_Repositories-000000?style=for-the-badge&logo=github&logoColor=22C55E" alt="Explore all repositories" />
   </a>
 </div>
 
@@ -185,7 +185,7 @@
 </p>
 
 <a id="tech-toolbox"></a>
-## Tech Toolbox
+## Tech Arsenal
 
 <div align="center">
   <table>
@@ -196,32 +196,32 @@
     <tr>
       <td align="center"><strong>Languages &amp; Web</strong></td>
       <td>
-        <img src="https://img.shields.io/badge/C-2563EB?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-        <img src="https://img.shields.io/badge/C%2B%2B-DC2626?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-        <img src="https://img.shields.io/badge/Java-1D4ED8?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-        <img src="https://img.shields.io/badge/JavaScript-B91C1C?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
-        <img src="https://img.shields.io/badge/HTML5-EF4444?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-        <img src="https://img.shields.io/badge/CSS3-3B82F6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3" />
+        <img src="https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=22C55E" alt="C" />
+        <img src="https://img.shields.io/badge/C%2B%2B-052E16?style=for-the-badge&logo=cplusplus&logoColor=E5E7EB" alt="C++" />
+        <img src="https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=22C55E" alt="Java" />
+        <img src="https://img.shields.io/badge/JavaScript-052E16?style=for-the-badge&logo=javascript&logoColor=E5E7EB" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=22C55E" alt="HTML5" />
+        <img src="https://img.shields.io/badge/CSS3-052E16?style=for-the-badge&logo=css&logoColor=E5E7EB" alt="CSS3" />
       </td>
     </tr>
     <tr>
       <td align="center"><strong>Cloud &amp; Automation</strong></td>
       <td>
-        <img src="https://img.shields.io/badge/Vercel-0B0F1A?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-        <img src="https://img.shields.io/badge/Netlify-2563EB?style=for-the-badge&logo=netlify&logoColor=white" alt="Netlify" />
-        <img src="https://img.shields.io/badge/Firebase-DC2626?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase" />
-        <img src="https://img.shields.io/badge/Google_Cloud-1D4ED8?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
-        <img src="https://img.shields.io/badge/GitHub_Actions-B91C1C?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-        <img src="https://img.shields.io/badge/n8n-EF4444?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
+        <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=22C55E" alt="Vercel" />
+        <img src="https://img.shields.io/badge/Netlify-052E16?style=for-the-badge&logo=netlify&logoColor=E5E7EB" alt="Netlify" />
+        <img src="https://img.shields.io/badge/Firebase-000000?style=for-the-badge&logo=firebase&logoColor=22C55E" alt="Firebase" />
+        <img src="https://img.shields.io/badge/Google_Cloud-052E16?style=for-the-badge&logo=googlecloud&logoColor=E5E7EB" alt="Google Cloud" />
+        <img src="https://img.shields.io/badge/GitHub_Actions-000000?style=for-the-badge&logo=githubactions&logoColor=22C55E" alt="GitHub Actions" />
+        <img src="https://img.shields.io/badge/n8n-052E16?style=for-the-badge&logo=n8n&logoColor=E5E7EB" alt="n8n" />
       </td>
     </tr>
     <tr>
       <td align="center"><strong>Version Control &amp; Creative</strong></td>
       <td>
-        <img src="https://img.shields.io/badge/Git-DC2626?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-        <img src="https://img.shields.io/badge/GitHub-0B0F1A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-        <img src="https://img.shields.io/badge/Canva-2563EB?style=for-the-badge&logo=canva&logoColor=white" alt="Canva" />
-        <img src="https://img.shields.io/badge/Adobe_Lightroom-1D4ED8?style=for-the-badge&logo=adobelightroom&logoColor=white" alt="Adobe Lightroom" />
+        <img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=22C55E" alt="Git" />
+        <img src="https://img.shields.io/badge/GitHub-052E16?style=for-the-badge&logo=github&logoColor=E5E7EB" alt="GitHub" />
+        <img src="https://img.shields.io/badge/Canva-000000?style=for-the-badge&logo=canva&logoColor=22C55E" alt="Canva" />
+        <img src="https://img.shields.io/badge/Adobe_Lightroom-052E16?style=for-the-badge&logo=adobelightroom&logoColor=E5E7EB" alt="Adobe Lightroom" />
       </td>
     </tr>
   </table>
@@ -246,14 +246,14 @@
 ## GitHub Analytics
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=crazy-develop&show_icons=true&include_all_commits=true&rank_icon=github&bg_color=0B0F1A&title_color=EF4444&text_color=E2E8F0&icon_color=3B82F6&border_color=1E293B&border_radius=14" alt="Dushyant's GitHub stats" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=crazy-develop&layout=compact&langs_count=8&bg_color=0B0F1A&title_color=3B82F6&text_color=E2E8F0&border_color=1E293B&border_radius=14" alt="Dushyant's most used languages" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=crazy-develop&show_icons=true&include_all_commits=true&rank_icon=github&bg_color=000000&title_color=22C55E&text_color=E5E7EB&icon_color=4ADE80&border_color=1F2E27&border_radius=12" alt="Dushyant's GitHub stats" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=crazy-develop&layout=compact&langs_count=8&bg_color=000000&title_color=22C55E&text_color=E5E7EB&border_color=1F2E27&border_radius=12" alt="Dushyant's most used languages" />
 </div>
 
 <br />
 
 <div align="center">
-  <img width="98%" src="https://streak-stats.demolab.com?user=crazy-develop&background=0B0F1A&border=1E293B&stroke=1E293B&ring=EF4444&fire=3B82F6&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=EF4444&sideLabels=94A3B8&dates=64748B&border_radius=14" alt="Dushyant's GitHub contribution streak" />
+  <img width="98%" src="https://streak-stats.demolab.com?user=crazy-develop&background=000000&border=1F2E27&stroke=1F2E27&ring=22C55E&fire=4ADE80&currStreakNum=FFFFFF&sideNums=E5E7EB&currStreakLabel=22C55E&sideLabels=9CA3AF&dates=6B7280&border_radius=12" alt="Dushyant's GitHub contribution streak" />
 </div>
 
 <br />
@@ -263,7 +263,7 @@
   <br />
   <div align="center">
     <a href="https://github.com/Ashutosh00710/github-readme-activity-graph">
-      <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=crazy-develop&bg_color=0B0F1A&color=E2E8F0&line=3B82F6&point=EF4444&area=true&area_color=1E293B&title_color=EF4444&hide_border=false&border_color=1E293B&radius=14&custom_title=Contribution%20Activity" alt="Dushyant's contribution activity graph" />
+      <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=crazy-develop&bg_color=000000&color=E5E7EB&line=22C55E&point=FFFFFF&area=true&area_color=052E16&title_color=22C55E&hide_border=false&border_color=1F2E27&radius=12&custom_title=Contribution%20Activity" alt="Dushyant's contribution activity graph" />
     </a>
   </div>
 </details>
@@ -271,7 +271,7 @@
 <br />
 
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&border=true" alt="Daily Developer Quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=chartreuse-dark&border=true" alt="Daily Developer Quote" />
 </div>
 
 <p align="center">
@@ -284,23 +284,23 @@
 <div align="center">
 
   <p>
-    Have an interesting project, hackathon idea, or open-source opportunity?<br />
-    <strong>I'm always happy to connect, learn, and build something meaningful.</strong>
+    Have an ambitious project, hackathon idea, or open-source opportunity?<br />
+    <strong>I'm always ready to collaborate, engineer, and build something remarkable.</strong>
   </p>
 
   <p>
     <a href="mailto:dushyantsaini.whatin@gmail.com">
-      <img src="https://img.shields.io/badge/Start_a_Conversation-DC2626?style=for-the-badge&logo=gmail&logoColor=white" alt="Start a conversation" />
+      <img src="https://img.shields.io/badge/Start_a_Conversation-15803D?style=for-the-badge&logo=gmail&logoColor=white" alt="Start a conversation" />
     </a>
     &nbsp;
     <a href="https://github.com/crazy-develop">
-      <img src="https://img.shields.io/badge/Follow_on_GitHub-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" />
+      <img src="https://img.shields.io/badge/Follow_on_GitHub-000000?style=for-the-badge&logo=github&logoColor=22C55E" alt="Follow on GitHub" />
     </a>
   </p>
 
   <br />
 
-  <!-- Custom CSS-Animated Red × Blue Footer Wave -->
-  <img width="100%" src="./assets/footer.svg" alt="Crafted with precision by Dushyant Saini" />
+  <!-- Custom CSS-Animated Doctor Doom Footer Wave -->
+  <img width="100%" src="./assets/footer.svg" alt="Forged in code by Dushyant Saini — DOOM Edition" />
 
 </div>

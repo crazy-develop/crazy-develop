@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" role="img" aria-label="Footer wave">
+  <defs>
+    <linearGradient id="footerBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B63CE" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#00C6FF" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#0B63CE" stop-opacity="0.85" />
+    </linearGradient>
+    <linearGradient id="footerDeep" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A0E17" />
+      <stop offset="100%" stop-color="#0D1B2A" />
+    </linearGradient>
+    <clipPath id="footerClip">
+      <rect x="0" y="0" width="1200" height="120" rx="14" ry="14" />
+    </clipPath>
+    <style>
+      .wave1 { animation: drift 9s ease-in-out infinite alternate; }
+      .wave2 { animation: drift2 12s ease-in-out infinite alternate; }
+      .foot-text {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 13px;
+        fill: #C9D1D9;
+        letter-spacing: 0.6px;
+      }
+      @keyframes drift {
+        from { transform: translateX(0px); }
+        to { transform: translateX(-40px); }
+      }
+      @keyframes drift2 {
+        from { transform: translateX(-20px); }
+        to { transform: translateX(25px); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .wave1, .wave2 { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#footerClip)">
+    <rect width="1200" height="120" fill="url(#footerDeep)" />
+    <path class="wave1" d="M 0 42 Q 200 18 400 42 T 800 42 T 1200 42 L 1280 42 L 1280 120 L -40 120 Z" fill="url(#footerBg)" fill-opacity="0.28" />
+    <path class="wave2" d="M -40 62 Q 180 38 380 62 T 780 62 T 1240 62 L 1240 120 L -40 120 Z" fill="url(#footerBg)" fill-opacity="0.45" />
+    <text class="foot-text" x="600" y="96" text-anchor="middle">
+      Crafted with precision by Dushyant Saini  •  Keep Building &amp; Keep Learning
+    </text>
+    <rect x="0.5" y="0.5" width="1199" height="119" rx="14" ry="14" fill="none" stroke="#30363D" stroke-opacity="0.7" />
+  </g>
+</svg>

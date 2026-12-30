@@ -56,10 +56,17 @@
 > *"Precision in architecture. Discipline in code. Dominance in execution."*
 
 <div align="center">
-  <!-- Dual Armored Panel: Terminal Card + Animated B&W Hacker ASCII Portrait -->
-  <img width="58%" src="./assets/terminal.svg" alt="dushyant@latveria profile.json" align="middle" />
-  &nbsp;
-  <img width="38%" src="./assets/ascii-portrait.svg" alt="Dushyant Saini — Animated B&W ASCII Code Portrait" align="middle" />
+  <!-- Symmetrical 2-Column Armored Panel: Terminal Card + B&W ASCII Portrait -->
+  <table>
+    <tr>
+      <td width="60%" align="center" valign="middle">
+        <img width="100%" src="./assets/terminal.svg" alt="dushyant@latveria profile.json" />
+      </td>
+      <td width="40%" align="center" valign="middle">
+        <img width="100%" src="./assets/ascii-portrait.svg" alt="Dushyant Saini — Animated B&W ASCII Code Portrait" />
+      </td>
+    </tr>
+  </table>
 </div>
 
 <br />
